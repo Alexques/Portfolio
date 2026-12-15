@@ -1,32 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nb">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Om meg</title>
     <link rel="stylesheet" href="Stylesheet.css">
     <link rel="shortcut icon" href="AVOICON (1).ico" type="image/x-icon">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-<body>
-        <button onclick="myFunction()" class="dropbtn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hamburger_icon.svg/1200px-Hamburger_icon.svg.png" alt=""></button>
-        <div id="myDropdown" class="dropdown-content">
-            <a href="kontakt.html">kontakt</a>
-            <a href="minArbeid.html">min Arbeid</a>
-            <a href="index.html">Hjem</a>
-        </div>   
-        
-        
-
-
-
-
-        <h1>Om meg</h1>
-        <p>hei jeg hetter Alexander og er 17 år går på Informasjonsteknologi og medieproduksjon</p>
-        <br>
-        
-        <br>
-        <p>jeg liker å programere diverse ting</p>
+<body id="top">
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Alexander<span class="brand-dot">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span class="sr-only">Åpne meny</span></button>
+        <nav class="main-nav" id="main-nav"><a href="index.html">Hjem</a><a href="minArbeid.html">Arbeid</a><a class="active" href="ommeg.html">Om meg</a><a class="nav-cta" href="kontakt.html">Ta kontakt <span>↗</span></a></nav>
+    </header>
+    <main class="page-shell">
+        <section class="about-grid reveal">
+            <div class="about-heading">
+                <p class="eyebrow"><span></span> Om meg</p>
+                <h1>Hei, jeg er<br><em>Alexander.</em></h1>
+            </div>
+            <div class="about-copy">
+                <p class="about-lead">17 år og elev innen Informasjonsteknologi og medieproduksjon.</p>
+                <p>Jeg liker å lage ting på datamaskinen — fra programmering og 3D til grafisk design. Det jeg liker best er å ta en idé fra første tanke til ferdig resultat.</p>
+                <div class="skill-list">
+                    <div><span>01</span><p>Programmering</p></div>
+                    <div><span>02</span><p>Grafisk design</p></div>
+                    <div><span>03</span><p>3D &amp; modellering</p></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer><p>© 2026 Alexander Vestveit Olsen</p><a href="#top">Til toppen ↑</a></footer>
     
 </body>
 </html>

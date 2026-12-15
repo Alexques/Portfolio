@@ -1,36 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nb">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="Stylesheet.css">
     <link rel="shortcut icon" href="AVOICON (1).ico" type="image/x-icon">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <title>Mine Arbeid</title>
 </head>
-<body>
-    
-        <button onclick="myFunction()" class="dropbtn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hamburger_icon.svg/1200px-Hamburger_icon.svg.png" alt=""></button>
-        <div id="myDropdown" class="dropdown-content">
-            <a href="kontakt.html">kontakt</a>
-            <a href="index.html">Hjem</a>
-            <a href="ommeg.html">Om meg</a>
-        </div>      
-    <h1>Min Arbeid</h1>
-    <h1>Unreal Engine</h1>
-    <img id="UE" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Unreal_Engine_Logo.svg/2509px-Unreal_Engine_Logo.svg.png" alt="Unreal_Engine_Logo" class="center">
-    <h1>Fuison 360</h1>
-    <img src="Skjermbilde 2025-10-23 091755.png" alt="fuison-arbeid" class="centerr">
-    <h1>Photoshop</h1>
-    <img src="Silence of the lambs.jpg" alt="movie poster recreate" class="center">
-    <h1>Scratch</h1>
-    <div class="container">
-   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Scratchlogo.svg/1200px-Scratchlogo.svg.png" alt="Scratchlogo"class="image"class="center">
-   <div class="overlay">
-    
-        <a href="https://scratch.mit.edu/users/Alexquest1/" target="_blank"><div class="text">click se profilen min</div></a>
-    </div>
-    </div>
+<body id="top">
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Alexander<span class="brand-dot">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span class="sr-only">Åpne meny</span></button>
+        <nav class="main-nav" id="main-nav"><a href="index.html">Hjem</a><a class="active" href="minArbeid.html">Arbeid</a><a href="ommeg.html">Om meg</a><a class="nav-cta" href="kontakt.html">Ta kontakt <span>↗</span></a></nav>
+    </header>
+    <main class="page-shell">
+        <section class="page-heading reveal">
+            <p class="eyebrow"><span></span> Utvalgt arbeid</p>
+            <h1>Prosjekter &amp;<br><em>kompetanse.</em></h1>
+        </section>
+        <section class="project-grid">
+            <article class="project-card project-wide reveal">
+                <div class="project-visual visual-model">
+                    <img src="Skjermbilde 2025-10-23 091755.png" alt="3D-modellering i Fusion 360">
+                    <span class="project-index">01</span>
+                </div>
+                <div class="project-info"><div><p>CAD / 3D MODELLERING</p><h2>Fusion 360</h2></div><span>↗</span></div>
+            </article>
+            <article class="project-card reveal">
+                <div class="project-visual visual-poster">
+                    <img src="Silence of the lambs.jpg" alt="Nydesign av Silence of the Lambs filmplakat">
+                    <span class="project-index">02</span>
+                </div>
+                <div class="project-info"><div><p>GRAFISK DESIGN</p><h2>Photoshop</h2></div><span>↗</span></div>
+            </article>
+            <article class="project-card reveal">
+                <a class="project-visual visual-scratch" href="https://scratch.mit.edu/users/Alexquest1/" target="_blank" rel="noopener" aria-label="Besøk Scratch-profilen">
+                    <span class="scratch-symbol">S</span>
+                    <span class="project-index">03</span>
+                </a>
+                <div class="project-info"><div><p>SPILL / PROGRAMMERING</p><h2>Scratch</h2></div><a href="https://scratch.mit.edu/users/Alexquest1/" target="_blank" rel="noopener" aria-label="Åpne Scratch-profil">↗</a></div>
+            </article>
+            <article class="project-card project-wide reveal">
+                <div class="project-visual visual-unreal">
+                    <div class="ue-mark">U</div>
+                    <span class="project-index">04</span>
+                </div>
+                <div class="project-info"><div><p>3D / SPILLMOTOR</p><h2>Unreal Engine</h2></div><span>↗</span></div>
+            </article>
+        </section>
+    </main>
+    <footer><p>© 2026 Alexander Vestveit Olsen</p><a href="#top">Til toppen ↑</a></footer>
     
 </body>
 </html>

@@ -1,9 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nb">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="Stylesheet.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="shortcut icon" href="AVOICON (1).ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>kontakt</title>
@@ -18,29 +21,29 @@
     }
     </script>
 </head>
-<body>
-
-    <form action="?" method="POST">
-      
-      <br/>
-    </form>
-    <div id="grad">
-   
-        <button onclick="myFunction()" class="dropbtn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hamburger_icon.svg/1200px-Hamburger_icon.svg.png" alt=""></button>
-        <div id="myDropdown" class="dropdown-content">
-            <a href="index.html">Hjem</a>
-            <a href="minArbeid.html">Min Arbeid</a>
-            <a href="ommeg.html">Om meg</a>
-        </div>      
-    
-    <h1>Kontakt</h1>
-    
-    <div class="g-recaptcha" data-sitekey="6Lcf7_IrAAAAAFoR66cDsGlWnb_h-BHV2wJLL9S5" data-callback="captchaVerified"></div>
-    
-    <div id="protected-content" >
-    <p>tlf : <b>97584600</b></p>
-    <p>Epost : <a href="alexandervestveitolsen@gmail.com">Alexandervestveitolsen@gmail.com</a></p>   
-    </div>
-    </body>
-    </div>
+<body id="top">
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Alexander<span class="brand-dot">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span class="sr-only">Åpne meny</span></button>
+        <nav class="main-nav" id="main-nav"><a href="index.html">Hjem</a><a href="minArbeid.html">Arbeid</a><a href="ommeg.html">Om meg</a><a class="active nav-cta" href="kontakt.html">Ta kontakt <span>↗</span></a></nav>
+    </header>
+    <main class="page-shell">
+        <section class="contact-grid reveal">
+            <div>
+                <p class="eyebrow"><span></span> Kontakt</p>
+                <h1>La oss lage<br><em>noe sammen.</em></h1>
+            </div>
+            <div class="contact-panel">
+                <p>Verifiser at du er menneske for å se kontaktopplysningene.</p>
+                <div class="g-recaptcha" data-sitekey="6Lcf7_IrAAAAAFoR66cDsGlWnb_h-BHV2wJLL9S5" data-callback="captchaVerified"></div>
+                <div id="protected-content">
+                    <a class="contact-row" href="tel:+4797584600"><span>Telefon</span><strong>975 84 600 ↗</strong></a>
+                    <a class="contact-row" href="mailto:alexandervestveitolsen@gmail.com"><span>E-post</span><strong>Send en melding ↗</strong></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer><p>© 2026 Alexander Vestveit Olsen</p><a href="#top">Til toppen ↑</a></footer>
+</body>
 </html>
